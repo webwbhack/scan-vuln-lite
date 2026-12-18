@@ -55,4 +55,4 @@ Menú interactivo, instalación automática de dependencias y **todos los result
 ```bash
 git clone https://github.com/webwbhack/scan-vuln-lite.git
 cd scan-vuln-lite
-chmod +x scan-vuln-lite.sh
+chmod +x scanvulnlite.sh
